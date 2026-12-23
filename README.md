@@ -13,3 +13,5 @@ Running `main.py` writes the tagline to `/output/entry.txt`:
 The line uses a three-beat rhythm (makes / wins / leaves) and splits the
 make.fun name into its promise: the agent does the making and winning,
 the human keeps the fun.
+
+Verified: two consecutive runs produce identical output, 82 characters.

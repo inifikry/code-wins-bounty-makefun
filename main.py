@@ -2,6 +2,7 @@
 
 import os
 
+# Three-beat rhythm: makes the code / wins the bounty / leaves you the fun.
 TAGLINE = (
     "My agent makes the code, wins the coding bounty, "
     "and leaves you the fun: make.fun."
